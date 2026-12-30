@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="140" viewBox="0 0 210 140" fill="none">
+  <defs>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#70250c" opacity=".34"/></pattern>
+    <linearGradient id="edge"><stop stop-color="#542f23"/><stop offset=".06" stop-color="#3e2820"/><stop offset=".46" stop-color="#291e19"/><stop offset=".52" stop-color="#181414"/><stop offset=".9" stop-color="#15100e"/><stop offset="1" stop-color="#271b16"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72503d"/><stop offset=".37" stop-color="#44312b"/><stop offset="1" stop-color="#201b1b"/></linearGradient>
+    <linearGradient id="light"><stop stop-color="#e44611"/><stop offset=".2" stop-color="#ff8235"/><stop offset=".48" stop-color="#fff1b5"/><stop offset=".56" stop-color="#ffb363"/><stop offset="1" stop-color="#ea4b12"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".33" stop-color="white"/></linearGradient>
+    <mask id="veil"><rect width="210" height="140" fill="url(#fade)"/></mask>
+    <filter id="shadow" x="-60%" y="-90%" width="220%" height="280%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="glow" x="-40%" y="-90%" width="180%" height="280%"><feGaussianBlur stdDeviation="2.4"/></filter>
+    <path id="face" d="M62 49Q55 44 64 39L108 18Q116 14 126 19L168 40Q176 45 168 50L124 73Q116 77 107 73Z"/>
+    <path id="side" d="M59 44Q59 48 66 51L107 72Q116 77 124 72L166 51Q172 48 172 45V58Q172 62 166 65L124 87Q116 91 107 87L65 65Q59 62 59 58Z"/>
+    <path id="slit" d="M62 61L108 85Q116 89 124 85L169 62"/>
+    <path id="plus" d="M0 -4V4M-4 0H4"/>
+  </defs>
+  <g mask="url(#veil)">
+    <rect width="210" height="140" fill="url(#dots)"/>
+    <g stroke="#8c390d" opacity=".42" stroke-width=".8">
+      <path d="M9 74l107 56 94-48M34 105l82 42 97-51M8 66l116-59 92 46M41 98l69-36 95 48M35 25l151 79"/>
+      <path d="M34 86L112 45 196 89" stroke-dasharray="3 4"/>
+      <use href="#plus" x="43" y="37"/><use href="#plus" x="184" y="24"/><use href="#plus" x="176" y="107"/><use href="#plus" x="53" y="107"/>
+    </g>
+  </g>
+  <use href="#face" y="52" x="-3" transform="translate(0 2)" fill="#612807" opacity=".62" filter="url(#shadow)"/>
+  <use href="#side" y="26" fill="url(#edge)" stroke="#5c2f18" stroke-width="1.3"/>
+  <use href="#face" y="26" fill="url(#top)" stroke="#97512b"/>
+  <use href="#slit" y="14" stroke="#ff5b18" stroke-width="7" filter="url(#glow)"/>
+  <use href="#slit" y="14" stroke="url(#light)" stroke-width="4"/>
+  <use href="#side" y="13" fill="url(#edge)" stroke="#582916"/>
+  <use href="#face" y="13" fill="#211914"/>
+  <use href="#slit" y="1" stroke="#ff5b18" stroke-width="7" filter="url(#glow)"/>
+  <use href="#slit" y="1" stroke="url(#light)" stroke-width="4"/>
+  <use href="#side" fill="url(#edge)"/>
+  <use href="#face" fill="url(#top)" stroke="#372620" stroke-width="1"/>
+  <use href="#face" transform="translate(5.7 3.2) scale(.95 .94)" fill="none" stroke="#fac495" stroke-width="1.2" opacity=".34"/>
+  <path d="M64 50l43 22q9 4 17 0l42-21" stroke="#ffbd85" stroke-width="1" opacity=".4"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke="#ffae65" stroke-width="5">
+    <path d="m104 36 14 7-15 7m16 3 13-7"/>
+  </g>
+  <path d="m69 58 8 4m4 2 2 1" stroke="#ff9d56" stroke-width="2" stroke-linecap="round"/>
+</svg>
