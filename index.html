@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-tunnel="https://savxm-2a09-bac5-4e59-32aa--50c-4e.run.pinggy-free.link" data-proof="06424fba0e0416d649f7993706e6e6eb8dbd8819e1b01bb766209b382f5d07fc">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>Open Forge Remote</title>
+<style>body{background:#161513;color:#faf7ef;font:18px system-ui;text-align:center;margin:30vh auto}a{color:#ffa267}</style>
+<p><a href="https://savxm-2a09-bac5-4e59-32aa--50c-4e.run.pinggy-free.link">Open Forge Remote ↗</a></p>
+<noscript><meta http-equiv="refresh" content="0;url=https://savxm-2a09-bac5-4e59-32aa--50c-4e.run.pinggy-free.link"></noscript>
+<script>
+// Read the latest redirect even while Pages is still serving an older copy.
+const fallback=document.documentElement.dataset.tunnel
+const go=url=>location.replace(url)
+const timeout=setTimeout(()=>go(fallback),3500)
+fetch('https://raw.githubusercontent.com/Varunmeghjiani/forge-remote-link/gh-pages/index.html?v='+Date.now(),{cache:'no-store',referrerPolicy:'no-referrer'})
+.then(r=>r.text()).then(text=>{
+ const next=text.match(/data-tunnel="(https:\/\/[a-z0-9-]+\.(?:trycloudflare\.com|run\.pinggy-free\.link|free\.pinggy\.net))"/)
+ clearTimeout(timeout)
+ go(next?next[1]:fallback)
+}).catch(()=>go(fallback))
+</script></html>
